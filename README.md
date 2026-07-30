@@ -1,3 +1,3 @@
-# Project Name
+# weather-log
 
-A new project initialized by repo-init.
+A Spring Boot weather journal application for logging and querying weather snapshots.
