@@ -1,10 +1,25 @@
 package com.weatherjournal.dto;
 
+import java.time.LocalDateTime;
+
 public class WeatherSnapshot {
 
+    private Long id;
     private String city;
-    private Double temperature;
-    private String weatherDescription;
+    private LocalDateTime dateTime;
+    private Double temperatureC;
+    private Integer humidity;
+    private String condition;
+    private Double windSpeed;
+    private String notes;
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
 
     public String getCity() {
         return city;
@@ -14,19 +29,51 @@ public class WeatherSnapshot {
         this.city = city;
     }
 
-    public Double getTemperature() {
-        return temperature;
+    public LocalDateTime getDateTime() {
+        return dateTime;
     }
 
-    public void setTemperature(Double temperature) {
-        this.temperature = temperature;
+    public void setDateTime(LocalDateTime dateTime) {
+        this.dateTime = dateTime;
     }
 
-    public String getWeatherDescription() {
-        return weatherDescription;
+    public Double getTemperatureC() {
+        return temperatureC;
     }
 
-    public void setWeatherDescription(String weatherDescription) {
-        this.weatherDescription = weatherDescription;
+    public void setTemperatureC(Double temperatureC) {
+        this.temperatureC = temperatureC;
+    }
+
+    public Integer getHumidity() {
+        return humidity;
+    }
+
+    public void setHumidity(Integer humidity) {
+        this.humidity = humidity;
+    }
+
+    public String getCondition() {
+        return condition;
+    }
+
+    public void setCondition(String condition) {
+        this.condition = condition;
+    }
+
+    public Double getWindSpeed() {
+        return windSpeed;
+    }
+
+    public void setWindSpeed(Double windSpeed) {
+        this.windSpeed = windSpeed;
+    }
+
+    public String getNotes() {
+        return notes;
+    }
+
+    public void setNotes(String notes) {
+        this.notes = notes;
     }
 }
