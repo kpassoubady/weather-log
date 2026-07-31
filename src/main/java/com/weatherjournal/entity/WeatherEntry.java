@@ -20,16 +20,25 @@ public class WeatherEntry {
     @Column(nullable = false)
     private String city;
 
-    private Double temperature;
+    @Column(nullable = false)
+    private LocalDateTime snapshotAt;
 
-    private String weatherDescription;
+    @Column(nullable = false)
+    private Double temperatureC;
 
-    private String note;
+    @Column(nullable = false)
+    private Integer humidity;
+
+    @Column(nullable = false)
+    private String condition;
+
+    @Column(nullable = false)
+    private Double windSpeed;
+
+    private String notes;
 
     @Column(nullable = false)
     private LocalDateTime createdAt;
-
-    private LocalDateTime deletedAt;
 
     public Long getId() {
         return id;
@@ -47,28 +56,52 @@ public class WeatherEntry {
         this.city = city;
     }
 
-    public Double getTemperature() {
-        return temperature;
+    public LocalDateTime getSnapshotAt() {
+        return snapshotAt;
     }
 
-    public void setTemperature(Double temperature) {
-        this.temperature = temperature;
+    public void setSnapshotAt(LocalDateTime snapshotAt) {
+        this.snapshotAt = snapshotAt;
     }
 
-    public String getWeatherDescription() {
-        return weatherDescription;
+    public Double getTemperatureC() {
+        return temperatureC;
     }
 
-    public void setWeatherDescription(String weatherDescription) {
-        this.weatherDescription = weatherDescription;
+    public void setTemperatureC(Double temperatureC) {
+        this.temperatureC = temperatureC;
     }
 
-    public String getNote() {
-        return note;
+    public Integer getHumidity() {
+        return humidity;
     }
 
-    public void setNote(String note) {
-        this.note = note;
+    public void setHumidity(Integer humidity) {
+        this.humidity = humidity;
+    }
+
+    public String getCondition() {
+        return condition;
+    }
+
+    public void setCondition(String condition) {
+        this.condition = condition;
+    }
+
+    public Double getWindSpeed() {
+        return windSpeed;
+    }
+
+    public void setWindSpeed(Double windSpeed) {
+        this.windSpeed = windSpeed;
+    }
+
+    public String getNotes() {
+        return notes;
+    }
+
+    public void setNotes(String notes) {
+        this.notes = notes;
     }
 
     public LocalDateTime getCreatedAt() {
@@ -77,13 +110,5 @@ public class WeatherEntry {
 
     public void setCreatedAt(LocalDateTime createdAt) {
         this.createdAt = createdAt;
-    }
-
-    public LocalDateTime getDeletedAt() {
-        return deletedAt;
-    }
-
-    public void setDeletedAt(LocalDateTime deletedAt) {
-        this.deletedAt = deletedAt;
     }
 }
